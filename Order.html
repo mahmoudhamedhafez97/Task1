@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+</head>
+<body>
+    <h1>Order This Meal</h1>
+    <form action="/">
+  <label for="name">Your Name:</label><br>
+  <input type="text" id="name" name="name"><br>
+
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email"><br>
+
+  <label for="phone">Phone Number:</label><br>
+  <input type="tel" id="phone" name="phone" ><br>
+
+<label for="Adress"">Address</label><br>
+<textarea id="Adress" name="address"></textarea><br>
+
+<label for="quantity">Quantity:</label><br>
+  <input type="number" id="quantity" name="quantity" ><br>
+
+<label for="date">Preferred Delivery Date:</label><br>
+  <input type="date" id="date" name="Delivery Date" ><br>
+<br>
+  <label for="time">Preferred Delivery Time:</label><br>
+  <input type="time" id="time" name="Delivery Time" ><br>
+<br>
+<label for="type">Choose Meal Size:</label><br>
+  
+  <select name="Meal Size" id="type">
+    <option value="Small">Small</option>
+    <option value="Medium">Medium</option>
+    <option value="Large">Large</option>
+  </select>
+<br><br>
+  <label>Spice Level</label><br>
+  <input type="radio" id="mild" name="Spice" value="Spice">
+  <label for="mild">Mild</label><br>
+
+  <input type="radio" id="medium" name="Spice" value="Medium">
+  <label for="medium">Medium</label><br>
+
+  <input type="radio" id="hot" name="Spice" value="Hot">
+  <label for="hot">Hot</label><br>
+
+<label>Extra Add-ons</label><br>
+  <input type="checkbox" id="cheese" name="Extra Add-ons" value="Cheese">
+  <label for="cheese"> Cheese</label><br>
+  <input type="checkbox" id="meat" name="Extra Add-ons" value="meat">
+  <label for="meat"> Meat</label><br>
+  <input type="checkbox" id="onion" name="Extra Add-ons" value="onion">
+  <label for="onion"> Onion</label><br><br>
+
+  <input type="submit" value="Submit Order">
+
+  <p><a href="/">Back to Home</a></p>
+</form>
+
+</body>
+</html>
